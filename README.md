@@ -1,64 +1,73 @@
-# PrepGenius AI
+# PrepGenius AI 🚀
+### AI-Powered Career Preparation Platform
 
-An AI-powered career preparation platform built using React and FastAPI.
+PrepGenius AI is a career preparation platform designed to help students and job seekers improve their resumes, identify skill gaps, and prepare for interviews.
 
-## Features
+## 📌 Problem Statement
 
-* Resume PDF Upload
-* Resume Text Extraction
-* ATS Score Calculation
-* Skill Gap Analysis
-* AI Suggestions
-* Mock Interview Module
-* Interview Feedback & Scoring
+Many students and fresh graduates struggle to create ATS-friendly resumes and prepare effectively for job interviews. PrepGenius AI aims to simplify this process by bringing resume analysis and interview preparation tools into one platform.
 
-## Tech Stack
+## ✨ Features
 
-### Frontend
+### 1. Resume Analyzer
+- Upload resumes in PDF format.
+- Extract text from uploaded resumes.
+- Analyze resume content.
+- Calculate an ATS score.
+- Identify skill gaps.
+- Generate improvement suggestions.
 
-* React
-* Vite
-* Tailwind CSS
+### 2. Mock Interview
+- Practice interview questions.
+- Receive interview feedback.
+- Evaluate responses through a scoring system.
 
-### Backend
+## 🛠️ Technology Stack
 
-* FastAPI
-* Python
-* pdfplumber
+| Layer | Technology |
+|---|---|
+| Frontend | React.js, Vite |
+| Styling | Tailwind CSS |
+| Backend | Python, FastAPI |
+| PDF Processing | pdfplumber |
+| Development Tools | VS Code, Git, GitHub |
 
-### Tools
+## 🏗️ Project Architecture
 
-* Git
-* GitHub
-* VS Code
+```text
+PrepGenius-AI/
+│
+├── frontend/
+│   ├── src/
+│   │   ├── pages/
+│   │   │   ├── Home.jsx
+│   │   │   ├── ResumeAnalyzer.jsx
+│   │   │   └── MockInterview.jsx
+│   │   ├── components/
+│   │   │   └── Navbar.jsx
+│   │   └── App.jsx
+│   └── package.json
+│
+├── backend/
+│   └── main.py
+│
+├── screenshots/
+│
+├── README.md
+└── .gitignore
+```
 
-## Screenshots
+## 🎯 Project Goals
 
-### Home Page
+- Make resume evaluation easier for students.
+- Help candidates identify missing skills.
+- Provide a structured interview practice experience.
+- Explore the practical application of AI in career preparation.
 
-![Home Page](screenshots/home-page.png)
-
-### Resume Analyzer
-
-![Resume Analyzer](screenshots/resume-analyzer.png)
-
-### ATS Results
-
-![ATS Results](screenshots/ats-results.png)
-
-### Mock Interview
-
-![Mock Interview](screenshots/mock-interview.png)
-
-## Future Scope
-
-* Gemini AI Integration
-* Personalized Interview Questions
-* Voice-Based Mock Interviews
-* Resume Improvement Reports
-* Job Recommendation Engine
-
-## Author
+## 👩‍💻 Developer
 
 **Nancy Khandelwal**
 
+Built as a hands-on project to explore full-stack development, backend API integration, document processing, and AI-driven career solutions.
+
+⭐ If you find this project interesting, feel free to explore the repository!
